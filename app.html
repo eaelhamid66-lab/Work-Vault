@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>WorkVault App | Local Smart Platform</title>
+  <meta
+    name="description"
+    content="WorkVault local application with sign up, sign in, dashboards, jobs, messaging, uploads, and role-based guidance."
+  >
+  <link rel="stylesheet" href="app.css">
+</head>
+<body>
+  <div class="aurora" aria-hidden="true"></div>
+
+  <section class="auth-shell" id="authShell">
+    <div class="auth-panel auth-brand-panel">
+      <span class="eyebrow">WorkVault Local App</span>
+      <h1>أنشئ حسابك الحقيقي وابدأ استخدام المنصة محليًا من غير سيرفرات معقدة</h1>
+      <p>
+        هذه النسخة مناسبة لك كطالب: أي مستخدم يمكنه التسجيل باسمه وبريده وكلمة مروره من داخل الموقع نفسه،
+        ثم استخدام لوحة كاملة فيها فرص ورسائل وخزنة مهنية ومسارات تطوير. كل البيانات تحفظ محليًا على نفس الجهاز والمتصفح.
+      </p>
+
+      <div class="feature-grid">
+        <article class="feature-card">
+          <strong>تسجيل حقيقي</strong>
+          <p>أي مستخدم يستطيع إنشاء حساب جديد من داخل الواجهة بدون الحاجة إلى حسابات ثابتة أو معدة مسبقًا.</p>
+        </article>
+        <article class="feature-card">
+          <strong>تشغيل محلي</strong>
+          <p>الخادم المحلي يشغّل الصفحات والروابط بدون قواعد بيانات سحابية أو إعدادات صعبة.</p>
+        </article>
+        <article class="feature-card">
+          <strong>خزنة مهنية</strong>
+          <p>أضف مستنداتك ومشروعاتك لتبني ملفًا مهنيًا مرتبًا يمكن مراجعته بسهولة داخل المنصة.</p>
+        </article>
+        <article class="feature-card">
+          <strong>توصيات ذكية</strong>
+          <p>تظهر لك فرص وخطوات مقترحة حسب الدور والمهارات لتجعل التجربة أكثر إقناعًا واحترافية.</p>
+        </article>
+      </div>
+
+      <div class="demo-card">
+        <span class="section-kicker">كيف تعمل هذه النسخة</span>
+        <div class="demo-list">
+          <article class="feature-card">
+            <strong>1. أنشئ حسابًا</strong>
+            <p>املأ الاسم والبريد وكلمة المرور وباقي البيانات الأساسية، وسيتم دخولك مباشرة بعد التسجيل.</p>
+          </article>
+          <article class="feature-card">
+            <strong>2. أكمل ملفك</strong>
+            <p>أضف المهارات والنبذة والجهة التعليمية أو جهة العمل لتظهر لك توصيات أقرب لوضعك.</p>
+          </article>
+          <article class="feature-card">
+            <strong>3. استخدم المنصة</strong>
+            <p>تنقّل بين الفرص والرسائل والأكاديمية والخزنة والمجتمع بدون الحاجة إلى أي إعداد خارجي.</p>
+          </article>
+        </div>
+        <p class="demo-note">
+          لاحقًا يمكن تطوير هذه النسخة وربطها بسيرفر وقاعدة بيانات حقيقية إذا احتجت ذلك، لكن الآن هي جاهزة كنسخة محلية قوية.
+        </p>
+        <div class="demo-actions">
+          <button type="button" class="primary-btn" data-auth-mode="register">أنشئ حسابًا الآن</button>
+          <a href="platform.html" class="secondary-btn">شاهد النسخة الاستعراضية</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="auth-panel auth-form-panel">
+      <div class="auth-tabs">
+        <button type="button" class="auth-tab" data-auth-mode="login">تسجيل الدخول</button>
+        <button type="button" class="auth-tab is-active" data-auth-mode="register">إنشاء حساب</button>
+      </div>
+
+      <form id="loginForm" class="auth-form hidden">
+        <div class="field-group">
+          <label for="loginEmail">البريد الإلكتروني</label>
+          <input id="loginEmail" name="email" type="email" placeholder="name@example.com" required>
+        </div>
+        <div class="field-group">
+          <label for="loginPassword">كلمة المرور</label>
+          <input id="loginPassword" name="password" type="password" placeholder="اكتب كلمة المرور" required>
+        </div>
+        <button type="submit" class="primary-btn auth-submit">دخول إلى WorkVault</button>
+      </form>
+
+      <form id="registerForm" class="auth-form">
+        <div class="field-split">
+          <div class="field-group">
+            <label for="registerName">الاسم</label>
+            <input id="registerName" name="name" type="text" placeholder="اكتب اسمك" required>
+          </div>
+          <div class="field-group">
+            <label for="registerRole">الدور</label>
+            <select id="registerRole" name="role" required>
+              <option value="student">طالب</option>
+              <option value="worker">عامل</option>
+              <option value="company">شركة</option>
+              <option value="school">مدرسة</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="field-split">
+          <div class="field-group">
+            <label for="registerEmail">البريد الإلكتروني</label>
+            <input id="registerEmail" name="email" type="email" placeholder="name@example.com" required>
+          </div>
+          <div class="field-group">
+            <label for="registerPassword">كلمة المرور</label>
+            <input id="registerPassword" name="password" type="password" placeholder="6 أحرف أو أكثر" required>
+          </div>
+        </div>
+
+        <div class="field-split">
+          <div class="field-group">
+            <label for="registerCity">المدينة</label>
+            <input id="registerCity" name="city" type="text" placeholder="القاهرة أو مدينتك">
+          </div>
+          <div class="field-group">
+            <label for="registerOrganization">المدرسة أو الشركة أو جهة العمل</label>
+            <input id="registerOrganization" name="organization" type="text" placeholder="اسم الجهة">
+          </div>
+        </div>
+
+        <div class="field-group">
+          <label for="registerHeadline">العنوان المهني</label>
+          <input id="registerHeadline" name="headline" type="text" placeholder="مثال: طالبة شبكات تبحث عن تدريب احترافي">
+        </div>
+
+        <div class="field-group">
+          <label for="registerSkills">المهارات</label>
+          <input id="registerSkills" name="skills" type="text" placeholder="Cisco, Support, Documentation">
+        </div>
+
+        <div class="field-group">
+          <label for="registerBio">نبذة قصيرة</label>
+          <textarea id="registerBio" name="bio" placeholder="اكتب نبذة سريعة عنك أو عن مؤسستك"></textarea>
+        </div>
+
+        <button type="submit" class="primary-btn auth-submit">إنشاء حساب وتشغيل المنصة</button>
+      </form>
+
+      <p class="auth-help">
+        الصفحة التعريفية:
+        <a href="index.html">Landing</a>
+        |
+        النسخة الاستعراضية:
+        <a href="platform.html">Platform Demo</a>
+      </p>
+      <p class="auth-help" id="authStatus">حالة الاتصال: جارٍ التحقق من الخادم...</p>
+    </div>
+  </section>
+
+  <section class="app-shell hidden" id="appShell">
+    <aside class="sidebar">
+      <a href="index.html" class="brand-link">
+        <span class="brand-mark">WV</span>
+        <span>
+          <strong>WorkVault App</strong>
+          <small>Local Smart Experience</small>
+        </span>
+      </a>
+
+      <div class="profile-card" id="sidebarProfile"></div>
+      <nav class="sidebar-nav" id="sidebarNav"></nav>
+      <div class="sidebar-footer">
+        <button type="button" class="ghost-btn" id="logoutButton">تسجيل الخروج</button>
+      </div>
+    </aside>
+
+    <section class="workspace">
+      <header class="workspace-header">
+        <div class="workspace-copy">
+          <span class="eyebrow" id="viewEyebrow">Workspace</span>
+          <h1 id="viewTitle">لوحة القيادة</h1>
+          <p id="viewDescription">من هنا ترى حالتك المهنية والفرص والتوصيات المرتبطة بملفك.</p>
+        </div>
+
+        <div class="workspace-actions">
+          <label class="search-shell" for="globalSearch">
+            <span>Search</span>
+            <input id="globalSearch" type="search" placeholder="ابحث داخل المنصة">
+          </label>
+          <button type="button" class="secondary-btn" id="aiRefreshButton">تحليل AI</button>
+        </div>
+      </header>
+
+      <div class="workspace-grid">
+        <main id="contentRoot" class="content-root"></main>
+
+        <aside class="rail">
+          <section class="rail-card" id="railStats"></section>
+          <section class="rail-card" id="railAi"></section>
+          <section class="rail-card" id="railForecast"></section>
+        </aside>
+      </div>
+    </section>
+  </section>
+
+  <div class="toast hidden" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>

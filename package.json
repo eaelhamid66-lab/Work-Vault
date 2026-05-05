@@ -1,0 +1,9 @@
+{
+  "name": "workvault-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "WorkVault full stack local app with Node.js, SQLite, authentication, uploads, and AI-style matching.",
+  "scripts": {
+    "start": "node server.js"
+  }
+}

@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>WorkVault | Smart Hiring Ecosystem</title>
+  <meta
+    name="description"
+    content="WorkVault is a smart recruitment ecosystem that connects students, workers, schools, and companies through verified profiles, AI interviews, job simulations, and direct hiring."
+  >
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="ambient-grid" aria-hidden="true"></div>
+
+  <header class="hero" id="top">
+    <nav class="topbar container">
+      <a class="brand" href="#top" aria-label="WorkVault home">
+        <span class="brand-mark">WV</span>
+        <span class="brand-copy">
+          <strong>WorkVault</strong>
+          <small>Smart Hiring Ecosystem</small>
+        </span>
+      </a>
+
+      <div class="nav-links">
+        <a href="#vision">الفكرة</a>
+        <a href="#ecosystem">المستخدمون</a>
+        <a href="#features">المميزات</a>
+        <a href="#roadmap">التطوير</a>
+        <a href="platform.html">المنصة الكاملة</a>
+        <a href="app.html">التطبيق الفعلي</a>
+      </div>
+
+      <a class="ghost-btn" href="app.html">دخول التطبيق</a>
+    </nav>
+
+    <div class="container hero-grid">
+      <div class="hero-copy reveal">
+        <span class="eyebrow">Graduation Project • AI + Recruitment + Education</span>
+        <h1>
+          منصة توظيف ذكية
+          <span>تربط الطالب والعامل بالشركة مباشرة من أول مهارة حتى أول عقد</span>
+        </h1>
+        <p class="hero-text">
+          WorkVault ليست مجرد موقع وظائف. هي منظومة مهنية كاملة تحفظ المستندات، تثبت المهارات عمليًا،
+          تربط المدارس الفنية بالشركات، وتستخدم الذكاء الاصطناعي لتسريع التوظيف، التدريب، والتوجيه المهني
+          في تجربة واحدة احترافية ومقنعة جدًا للجنة التخرج.
+        </p>
+
+        <div class="hero-actions">
+          <a class="primary-btn" href="app.html">افتح التطبيق الكامل</a>
+          <a class="secondary-btn" href="#journey">رحلة المستخدم</a>
+        </div>
+
+        <div class="metrics-strip">
+          <article class="metric-chip">
+            <strong class="count-up" data-target="14.9">0</strong>
+            <span>بطالة الشباب كنقطة ألم رئيسية</span>
+          </article>
+          <article class="metric-chip">
+            <strong class="count-up" data-target="4">0</strong>
+            <span>أطراف رئيسية: طالب، عامل، مدرسة، شركة</span>
+          </article>
+          <article class="metric-chip">
+            <strong class="count-up" data-target="24">0</strong>
+            <span>ساعات دعم وتحليل AI للمطابقة والتقييم</span>
+          </article>
+        </div>
+      </div>
+
+      <div class="hero-stage reveal delay-1">
+        <div class="status-ping">
+          <span class="ping-dot"></span>
+          <strong>Live Platform Pulse</strong>
+          <small>Matching, learning, and hiring in one flow</small>
+        </div>
+
+        <div class="stage-layout">
+          <section class="stage-card stage-card-main">
+            <div class="stage-head">
+              <div>
+                <span class="mini-label">Hiring Board</span>
+                <h2>لوحة قرارات سريعة للشركات</h2>
+              </div>
+              <span class="stage-pill">Verified Only</span>
+            </div>
+
+            <div class="match-list">
+              <article class="match-item">
+                <div class="match-icon">01</div>
+                <div>
+                  <strong>AI Video Interview</strong>
+                  <p>مقابلة أولية تقيس الثبات واللغة قبل وصول المرشح للشركة.</p>
+                </div>
+              </article>
+              <article class="match-item">
+                <div class="match-icon">02</div>
+                <div>
+                  <strong>Skill Radar</strong>
+                  <p>تقييم عملي للمهارة بدل الاعتماد على السيرة الورقية فقط.</p>
+                </div>
+              </article>
+              <article class="match-item">
+                <div class="match-icon">03</div>
+                <div>
+                  <strong>Escrow Wallet</strong>
+                  <p>تجميد الدفعات ثم تحويلها تلقائيًا بعد إنجاز العمل لضمان الحقوق.</p>
+                </div>
+              </article>
+            </div>
+          </section>
+
+          <section class="stage-card stage-card-signal">
+            <span class="mini-label">AI Signal Stream</span>
+            <div class="signal-card" id="signalCard">
+              <strong id="signalTitle">Market Demand Forecast</strong>
+              <p id="signalBody">
+                السوق محتاج متخصصي شبكات الشهر القادم. ابدأ الآن مسار التدريب المناسب.
+              </p>
+              <span id="signalMeta">Insight • Weekly Demand Alert</span>
+            </div>
+
+            <div class="radar-shell" aria-hidden="true">
+              <div class="radar-ring ring-a"></div>
+              <div class="radar-ring ring-b"></div>
+              <div class="radar-ring ring-c"></div>
+              <div class="radar-core">Skill Radar</div>
+              <span class="radar-node node-a"></span>
+              <span class="radar-node node-b"></span>
+              <span class="radar-node node-c"></span>
+              <span class="radar-node node-d"></span>
+            </div>
+          </section>
+
+          <section class="stage-card stage-card-bottom">
+            <div class="badge-row">
+              <span>Verified Badges</span>
+              <span>Sponsored Seat</span>
+              <span>Live Tournament</span>
+            </div>
+            <p>
+              من التدريب المدرسي إلى التوظيف المباشر، كل خطوة محفوظة داخل WorkVault كبصمة مهنية رقمية موثقة.
+            </p>
+          </section>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section" id="vision">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="eyebrow">Problem & Solution</span>
+          <h2>المشكلة واضحة، والحل عندنا أشمل من مواقع التوظيف التقليدية</h2>
+          <p>
+            العرض الأصلي ركز على صعوبة تنظيم أوراق العامل وضياع الفرص، ونحن حولناه إلى منصة تفكر في
+            التوظيف، التدريب، التحقق، وبناء المسار المهني من البداية للنهاية.
+          </p>
+        </div>
+
+        <div class="vision-grid">
+          <article class="panel reveal">
+            <span class="mini-label">Problem Statement</span>
+            <h3>الألم في السوق</h3>
+            <ul class="clean-list">
+              <li>العمال والطلاب لا يقدمون أنفسهم بشكل احترافي أو موثق.</li>
+              <li>الشركات تضيع وقتًا ومالًا في الفرز اليدوي والبحث عن المناسب.</li>
+              <li>السماسرة والوظائف الوهمية يخلقون تكلفة وخطرًا كبيرين.</li>
+              <li>الفجوة بين التعليم الفني واحتياجات السوق ما زالت واسعة.</li>
+            </ul>
+          </article>
+
+          <article class="panel panel-accent reveal delay-1">
+            <span class="mini-label">WorkVault Solution</span>
+            <h3>الحل الذكي</h3>
+            <ul class="clean-list">
+              <li>ملف مهني رقمي موحد يحتوي على كل الوثائق والإنجازات.</li>
+              <li>مطابقة ذكية بين المهارات الفعلية واحتياجات الشركات.</li>
+              <li>تقييم عملي عبر AI ومحاكاة ومقابلات أولية وتحديات مباشرة.</li>
+              <li>ربط المدارس الفنية بالشركات للتدريب والرعاية والتوظيف المبكر.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="ecosystem">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="eyebrow">Target Audience</span>
+          <h2>أربعة مستخدمين في نظام واحد بدل أربع منصات منفصلة</h2>
+          <p>
+            WorkVault يخدم الوكالات، الشركات، العمال، والطلاب، لكن النسخة المطورة تركز خصوصًا على
+            المدارس الفنية والشركات لخلق خط توظيف مبكر ومستدام.
+          </p>
+        </div>
+
+        <div class="persona-shell reveal delay-1">
+          <div class="persona-tabs" id="personaTabs"></div>
+          <article class="persona-panel" id="personaPanel"></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="journey">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="eyebrow">User Journey</span>
+          <h2>رحلة احترافية من أول مهارة حتى التحول إلى Mentor</h2>
+          <p>
+            المنصة لا تنتهي عند التوظيف، بل تبني دورة كاملة من التعلم والتقييم والعمل والعودة لمساندة
+            الأجيال التالية.
+          </p>
+        </div>
+
+        <div class="journey-grid">
+          <article class="journey-card reveal">
+            <span>01</span>
+            <h3>بناء الخزنة المهنية</h3>
+            <p>الطالب أو العامل يرفع مستنداته وشهاداته ومشاريعه لتكوين WorkVault احترافي ومنظم.</p>
+          </article>
+          <article class="journey-card reveal delay-1">
+            <span>02</span>
+            <h3>إثبات المهارة عمليًا</h3>
+            <p>محاكاة، مقابلات AI، وتحديات مصغرة تحول القدرات إلى أدلة عملية قابلة للقياس.</p>
+          </article>
+          <article class="journey-card reveal delay-2">
+            <span>03</span>
+            <h3>مطابقة وتوظيف مباشر</h3>
+            <p>الشركة تبحث وتتواصل مباشرة مع مرشحين موثقين بعيدًا عن السماسرة والفوضى.</p>
+          </article>
+          <article class="journey-card reveal delay-3">
+            <span>04</span>
+            <h3>تعلم دائري مستمر</h3>
+            <p>بعد التوظيف يعود الخريج كمرشد لطلاب المدرسة ضمن منظومة Alumni ذكية.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="features">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="eyebrow">Feature Universe</span>
+          <h2>كل المميزات الأساسية والمستقبلية في واجهة واحدة قابلة للتوسعة</h2>
+          <p>
+            أخذت محتوى العرض وأضفت الأفكار التي أرسلتها، ثم رتبتها في فئات واضحة حتى يظهر المشروع
+            قويًا ومنظمًا بدل أن يكون مجرد قائمة أفكار.
+          </p>
+        </div>
+
+        <div class="filter-bar reveal delay-1" id="featureFilters"></div>
+        <div class="feature-grid" id="featureGrid"></div>
+      </div>
+    </section>
+
+    <section class="section" id="advantage">
+      <div class="container">
+        <div class="advantage-grid">
+          <article class="spotlight-card reveal">
+            <span class="eyebrow">Live Hiring Tournament</span>
+            <h2>التوظيف بالشطارة في ميدان المسابقة</h2>
+            <p>
+              الشركة تفتح تحديًا مباشرًا، والمرشحون أو الطلاب يتنافسون في مهمة عملية حقيقية. الذكاء
+              الاصطناعي يراقب الجودة والوقت والدقة، والفائز يستلم عرض التوظيف داخل الخزنة فورًا.
+            </p>
+            <ul class="clean-list">
+              <li>يمنع التحيز ويقلل الاعتماد على الواسطة.</li>
+              <li>يثبت المهارة العملية بدل الكلام النظري.</li>
+              <li>يعطي الشركات قرارًا أسرع وأكثر عدلًا.</li>
+            </ul>
+          </article>
+
+          <article class="spotlight-card spotlight-card-dark reveal delay-1">
+            <span class="eyebrow">School x Company Pipeline</span>
+            <h2>ربط المدارس الفنية بالشركات قبل التخرج بوقت كافٍ</h2>
+            <p>
+              التدريب الصيفي، الرعاية، والمقعد الممول تتحول هنا إلى خط توظيف مبكر يضمن للشركات مواهب
+              جاهزة، ويمنح الطلاب أمانًا وفرصة دخل وتعلم حقيقي.
+            </p>
+            <div class="pipeline">
+              <span>مدرسة</span>
+              <span>تقييم</span>
+              <span>تدريب</span>
+              <span>رعاية</span>
+              <span>توظيف</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="research">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="eyebrow">Research & Impact</span>
+          <h2>الموقع مبني على بحث فعلي وأثر تنموي واضح</h2>
+          <p>
+            الشرائح الأصلية تضمنت البحث الميداني والتوافق مع أهداف التنمية، لذلك حافظنا على هذا العمود
+            الفقري داخل تصميم الموقع نفسه.
+          </p>
+        </div>
+
+        <div class="research-grid">
+          <article class="panel reveal">
+            <span class="mini-label">How We Collected Information</span>
+            <h3>مصادر بناء الفكرة</h3>
+            <div class="tile-list">
+              <div class="tile">مقابلات مع العمال حول تحديات التوظيف</div>
+              <div class="tile">مراقبة عمليات التوظيف التقليدية</div>
+              <div class="tile">استبيانات موجهة للشركات</div>
+              <div class="tile">استشارة متخصصي HR لفهم المتطلبات</div>
+            </div>
+          </article>
+
+          <article class="panel reveal delay-1">
+            <span class="mini-label">Market Pain</span>
+            <h3>التحديات التي نحلها</h3>
+            <div class="challenge-columns">
+              <div>
+                <strong>الشركات</strong>
+                <ul class="clean-list">
+                  <li>ارتفاع تكاليف التوظيف والفرز.</li>
+                  <li>صعوبة تقييم المهارات بدقة.</li>
+                  <li>بطء دورة التوظيف وقلة المرشحين المناسبين.</li>
+                </ul>
+              </div>
+              <div>
+                <strong>العمال والطلاب</strong>
+                <ul class="clean-list">
+                  <li>صعوبة الوصول لوظائف مناسبة وموثوقة.</li>
+                  <li>مشكلة تقديم النفس بشكل مهني.</li>
+                  <li>رسوم السماسرة وصعوبة التنقل ونقص المعلومات.</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+
+          <article class="panel reveal delay-2">
+            <span class="mini-label">SDGs & Future Plans</span>
+            <h3>الأثر والاتجاه المستقبلي</h3>
+            <div class="sdg-list">
+              <span>القضاء على الفقر عبر فرص عمل أفضل</span>
+              <span>دعم مدن ومجتمعات محلية مستدامة</span>
+              <span>التزام الشركات بالمسؤولية المجتمعية</span>
+              <span>تحول رقمي لتوظيف أكثر عدلًا وكفاءة</span>
+            </div>
+            <p class="future-note">
+              كما يدعم المشروع: دردشة داخلية، اتصال مباشر، تقييمات متبادلة، وإعلانات موثقة خالية من
+              الاحتيال كما ورد في خطة التطوير داخل العرض.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="roadmap">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="eyebrow">Build Roadmap</span>
+          <h2>هيكل جاهز لأن يتحول من عرض تخرج إلى منتج فعلي</h2>
+          <p>
+            الواجهة الحالية مصممة لتكون قوية بصريًا أمام اللجنة، وفي نفس الوقت منظمة برمجيًا حتى نضيف
+            التسجيل، قاعدة البيانات، ولوحات التحكم بسهولة لاحقًا.
+          </p>
+        </div>
+
+        <div class="roadmap-grid">
+          <article class="roadmap-card reveal">
+            <span>Phase 01</span>
+            <h3>Landing & Branding</h3>
+            <p>هوية قوية، عرض القيمة، والجمهور المستهدف في تجربة أولى تقنع من أول شاشة.</p>
+          </article>
+          <article class="roadmap-card reveal delay-1">
+            <span>Phase 02</span>
+            <h3>Authentication & Vault</h3>
+            <p>تسجيل مستخدمين، رفع ملفات، وبناء خزنة رقمية لكل طالب أو عامل أو شركة.</p>
+          </article>
+          <article class="roadmap-card reveal delay-2">
+            <span>Phase 03</span>
+            <h3>AI Matching Engine</h3>
+            <p>تحليل مهارات، مقابلات أولية، تنبيهات سوق، ومطابقة دقيقة بين العرض والطلب.</p>
+          </article>
+          <article class="roadmap-card reveal delay-3">
+            <span>Phase 04</span>
+            <h3>Ecosystem Expansion</h3>
+            <p>بطولات توظيف، محاكاة وظائف، شراكات مدارس وشركات، ومحفظة دفع ضامنة.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section cta-section" id="contact">
+      <div class="container">
+        <article class="cta-card reveal">
+          <div>
+            <span class="eyebrow">Ready For Demo</span>
+            <h2>نسخة الموقع جاهزة لتفتحها الآن في VS Code وتعرضها أو تطورها</h2>
+            <p>
+              بنيت الهيكل بطريقة تجعل إضافة أي ميزات جديدة لاحقًا سهلة جدًا، خصوصًا أن أغلب المحتوى
+              الديناميكي موجود داخل `main.js` كبيانات قابلة للتعديل السريع.
+            </p>
+          </div>
+
+          <div class="cta-actions">
+            <a class="primary-btn" href="app.html">شغل التطبيق الآن</a>
+            <a class="secondary-btn" href="#features">راجع المميزات</a>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer container">
+    <p>WorkVault • Graduation Project Concept • Built as a premium frontend prototype.</p>
+    <p id="footerYear">2026</p>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

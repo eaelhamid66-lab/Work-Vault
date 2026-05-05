@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>WorkVault Pro | Full Platform Experience</title>
+  <meta
+    name="description"
+    content="A premium multi-view WorkVault platform demo with jobs, network, messages, academy, verified vault, and school-company recruitment pipelines."
+  >
+  <link rel="stylesheet" href="platform.css">
+</head>
+<body>
+  <div class="app-backdrop" aria-hidden="true"></div>
+
+  <div class="platform-shell">
+    <aside class="sidebar">
+      <a class="sidebar-brand" href="index.html" aria-label="WorkVault landing page">
+        <span class="sidebar-mark">WV</span>
+        <span>
+          <strong>WorkVault Pro</strong>
+          <small>Talent, Hiring, and Growth</small>
+        </span>
+      </a>
+
+      <section class="profile-card">
+        <div class="avatar-ring">
+          <div class="avatar-core">YS</div>
+        </div>
+        <div>
+          <h2>Yehia Shoukry</h2>
+          <p>Product Owner • WorkVault Demo Account</p>
+        </div>
+      </section>
+
+      <nav class="side-nav" id="sideNav" aria-label="Platform sections"></nav>
+
+      <section class="sidebar-stack">
+        <article class="mini-card">
+          <span>Network Strength</span>
+          <strong>8.9 / 10</strong>
+          <p>ملف موثق + شبكة علاقات + مهارات مثبتة عمليًا.</p>
+        </article>
+        <article class="mini-card">
+          <span>Open Pipeline</span>
+          <strong>41 شركة</strong>
+          <p>توظيف مباشر، رعاية مبكرة، وتدريب صيفي متاح الآن.</p>
+        </article>
+        <a class="sidebar-link" href="app.html">فتح التطبيق الكامل</a>
+        <a class="sidebar-link" href="index.html">العودة إلى الصفحة الرئيسية</a>
+      </section>
+    </aside>
+
+    <section class="workspace">
+      <header class="workspace-header">
+        <div class="workspace-copy">
+          <span class="eyebrow">WorkVault Pro Platform</span>
+          <h1 id="viewTitle">لوحة القيادة</h1>
+          <p id="viewDescription">
+            تجربة منصة كاملة: وظائف، شبكة علاقات، رسائل، أكاديمية، وخزنة مهنية ذكية.
+          </p>
+        </div>
+
+        <div class="header-actions">
+          <label class="search-box" for="globalSearch">
+            <span>Search</span>
+            <input id="globalSearch" type="search" placeholder="ابحث عن وظيفة، شركة، مهارة، مدرسة...">
+          </label>
+          <button class="primary-btn" id="runAiButton" type="button">تشغيل AI Match</button>
+        </div>
+      </header>
+
+      <section class="ticker" id="tickerCard">
+        <strong id="tickerTitle">Demand Pulse</strong>
+        <span id="tickerBody">زيادة مرتقبة في الطلب على فنيي الشبكات ومشرفي المواقع خلال الأسابيع القادمة.</span>
+      </section>
+
+      <div class="workspace-grid">
+        <main class="view-root" id="viewRoot"></main>
+
+        <aside class="rail">
+          <section class="rail-card">
+            <span class="card-label">Skill Radar</span>
+            <h2>جاهزية المرشح</h2>
+            <div class="radar-bars" id="radarBars"></div>
+            <p id="radarSummary">
+              المنصة تجمع بين التقييم العملي، الاعتمادات، والشخصية المهنية لصناعة قرار توظيف أذكى.
+            </p>
+          </section>
+
+          <section class="rail-card">
+            <span class="card-label">Realtime Alerts</span>
+            <div class="alert-list" id="alertList"></div>
+          </section>
+
+          <section class="rail-card">
+            <span class="card-label">Quick Launch</span>
+            <div class="quick-actions">
+              <button type="button" class="quick-action" data-jump="jobs">الوظائف</button>
+              <button type="button" class="quick-action" data-jump="talent">المواهب</button>
+              <button type="button" class="quick-action" data-jump="academy">الأكاديمية</button>
+              <button type="button" class="quick-action" data-jump="vault">الخزنة</button>
+            </div>
+          </section>
+        </aside>
+      </div>
+    </section>
+  </div>
+
+  <div class="command-toast hidden" id="commandToast" role="status" aria-live="polite"></div>
+
+  <script src="platform.js"></script>
+</body>
+</html>
